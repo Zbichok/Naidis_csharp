@@ -153,7 +153,7 @@ namespace cssharp
 
                 int index = int.Parse(ost) - 1;
                 tulemus += prices[index] * mitu;
-                Console.WriteLine($"Sa ostsid {products[index]} hinnaga {prices[index] * mitu}");
+                Console.WriteLine($"Sa ostsid {products[index]} hinnaga {prices[index] * mitu}€");
             }
 
             Console.WriteLine($"Sa ostsid kokku {tulemus}");

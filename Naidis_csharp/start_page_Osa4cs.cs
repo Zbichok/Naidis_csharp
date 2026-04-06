@@ -20,25 +20,25 @@ namespace cssharp
                 List<string> list= new List<string>();
                 switch (valik)
                 {
-                    case "1": Osa4_funktsioonid.Faili_kirjutamine(); break;
-                    case "2": Osa4_funktsioonid.Faili_lugemine(); break;
+                    case "1": osa4.Faili_kirjutamine(); break;
+                    case "2": osa4.Faili_lugemine(); break;
                        
                     case "3":
                         Console.Write("failinimi: ");
                         fail = Console.ReadLine();
-                        Osa4_funktsioonid.Ridade_lugemine(fail);
+                        osa4.Ridade_lugemine(fail);
                   
 
                         break;
                     case "4":
                         Console.Write("failinimi: ");
                         fail = Console.ReadLine();
-                        list =  Osa4_funktsioonid.Ridade_lugemine_listiks(fail);
+                        list =  osa4.Ridade_lugemine_listiks(fail);
                         break;
 
-                    case "5": Osa4_funktsioonid.Listi_muutmine_kuvamine(); break;
-                    case "6": Osa4_funktsioonid.Otsing_nimekirjast(); break;
-                    case "7":Osa4_funktsioonid.Listi_salvestamine(); break;
+                    case "5": osa4.Listi_muutmine_kuvamine(); break;
+                    case "6": osa4.Otsing_nimekirjast(); break;
+                    case "7":osa4.Listi_salvestamine(); break;
                         
 
 

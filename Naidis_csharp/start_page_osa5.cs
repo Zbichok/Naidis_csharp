@@ -41,19 +41,19 @@ namespace cssharp
             {
 
                 case "1":
-                    osa5_funktsioonid.array_naide();
+                    osa5.array_naide();
                     break;
                 case "2":
-                    osa5_funktsioonid.Tuple();
+                    osa5.Tuple();
                     break;
                 case "3":
                     Person.List_klassiga();
                     break;
                 case "4":
-                    osa5_funktsioonid.LinkedList();
+                    osa5.LinkedList();
                     break;
                 case "5":
-                    osa5_funktsioonid.sonatlik();
+                    osa5.sonatlik();
                     break;
                 case "6":
                     ulesanded.Toidu_salvestamine_faili();

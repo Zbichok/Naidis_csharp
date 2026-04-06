@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace cssharp
 {
-    internal class Osa4_funktsioonid
+    internal class osa4
     {
         static List<string> kuude_list = new List<string>()
         {

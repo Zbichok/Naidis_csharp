@@ -14,7 +14,7 @@ using System.Xml.Linq;
 namespace cssharp
 {
 
-    internal class osa5_funktsioonid
+    internal class osa5
     {
         public static void array_naide()
         {
